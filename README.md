@@ -33,6 +33,9 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="gitlab" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="terraform" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/ansible/ansible-icon.svg" alt="ansible" width="40" height="40"/>
+  <img src="https://img.shields.io/badge/git-%23F05033.svg" alt="git" width="40" height="40"/>
+  <img src="https://img.shields.io/badge/github-%23121011.svg" alt="github" width="40" height="40"/>
+  
 </p>
 
 ### **Databases & Monitoring**
